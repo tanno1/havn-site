@@ -56,6 +56,21 @@ main {
   margin: 0 0 0.6rem;
 }
 
+.card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 1rem 0 0.35rem;
+}
+
+.legal-caps {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.legal-caps p {
+  margin: 0.5rem 0;
+}
+
 .card p, .card li {
   margin: 0.4rem 0;
   color: var(--text);

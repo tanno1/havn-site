@@ -13,6 +13,7 @@ To update the live site, copy changes from this `docs/` folder into `havn-site` 
 | **Marketing URL** | `https://tanno1.github.io/havn-site/` |
 | **Support URL** | `https://tanno1.github.io/havn-site/support.html` |
 | **Privacy Policy URL** | `https://tanno1.github.io/havn-site/privacy.html` |
+| **Terms and Conditions URL** | `https://tanno1.github.io/havn-site/terms.html` |
 
 SMS compliance (Twilio / carriers): `https://tanno1.github.io/havn-site/sms-consent.html`
 
